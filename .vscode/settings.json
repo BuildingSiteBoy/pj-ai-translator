@@ -1,0 +1,8 @@
+{
+    "kiroAgent.trustedCommands": [
+        "npm *",
+        "npx vitest run __tests__/config/models.test.ts",
+        "npx *",
+        "node *"
+    ]
+}
